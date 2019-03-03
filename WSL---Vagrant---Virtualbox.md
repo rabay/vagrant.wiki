@@ -1,0 +1,1 @@
+Vagrant no Windows com WSL e Virtualbox
